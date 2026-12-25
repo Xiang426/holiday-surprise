@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="一份来自好友的圣诞惊喜。">
+<meta name="robots" content="noindex,nofollow">
+<title>给你的圣诞惊喜</title>
+<style>
+:root{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#233b30;background:#f5f3e8}*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:40px 18px;background:radial-gradient(ellipse at 50% -10%,#c9e1cd 0%,#f5f3e8 62%);overflow-x:hidden}.card{position:relative;z-index:2;max-width:560px;width:100%;background:#fffefa;border-radius:30px;padding:40px 36px 30px;box-shadow:0 24px 74px #234a3722;border:1px solid #fff;text-align:center}.stamp{display:inline-block;color:#226c49;background:#e5f3e9;border-radius:100px;padding:8px 15px;font-size:14px;font-weight:650}.gift{font-size:70px;line-height:1;margin:24px auto 16px;animation:pop .6s cubic-bezier(.2,1.5,.4,1) both}h1{font-size:clamp(34px,7vw,52px);line-height:1.15;letter-spacing:-.05em;margin:0;color:#124833}p{line-height:1.8;font-size:16px}h2{font-size:23px;margin:0 0 4px}.message{color:#68766d;margin:12px auto 24px}.offer{background:#f1f6eb;border-radius:20px;text-align:left;padding:21px;margin:22px 0}.offer small{font-size:13px;font-weight:600;color:#5c7865;letter-spacing:.09em}.offer h2{margin:6px 0 14px;color:#194d36}.detail{display:flex;gap:12px;justify-content:space-between;padding:11px 0;border-top:1px solid #dce6d8;font-size:14px}.detail span{color:#66766b}.detail strong{text-align:right;font-weight:650}.btn{border:0;border-radius:14px;background:#19643f;color:white;font:inherit;font-weight:700;padding:15px 18px;width:100%;cursor:pointer;transition:background .2s,transform .2s}.btn:hover{background:#0d5130;transform:translateY(-1px)}.btn:focus-visible{outline:3px solid #e09c48;outline-offset:3px}footer{color:#798278;font-size:13px;line-height:1.65;margin-top:19px}.confetti{position:fixed;top:-20px;z-index:3;pointer-events:none;width:8px;height:14px;border-radius:2px;animation:fall var(--duration) var(--delay) linear both;left:var(--left);background:var(--color)}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(720deg);opacity:.7}}@keyframes pop{from{opacity:0;transform:scale(.5) rotate(-15deg)}to{opacity:1;transform:scale(1)}}@media(max-width:480px){body{padding:22px 14px}.card{padding:30px 20px 25px;border-radius:24px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.confetti{display:none}}
+</style></head>
+<body><main class="card">
+<div class="stamp">🎄 圣诞特别录用通知</div>
+<div class="gift" aria-hidden="true">🎁</div>
+<h1>恭喜马源！<br>你成功上当了！</h1>
+<p class="message">是不是已经开始考虑入职了？<br>别紧张，这是朋友送给你的圣诞彩蛋。</p>
+<section class="offer" aria-label="玩笑录用岗位">
+<small>你的专属 Offer</small><h2>首席快乐官</h2>
+<div class="detail"><span>汇报对象</span><strong>你的好朋友</strong></div>
+<div class="detail"><span>工作内容</span><strong>每天保持开心</strong></div>
+<div class="detail"><span>入职福利</span><strong>收获满满的好运</strong></div>
+<div class="detail"><span>入职日期</span><strong>2026 年 12 月 25 日</strong></div>
+</section>
+<button class="btn" id="celebrate">收下这份快乐 🎉</button>
+<p id="response" role="status" hidden>祝你早日拿到真正心仪的 Offer！</p>
+<footer>圣诞快乐，前程似锦！<br>本页面仅为好友间的节日玩笑，并非真实录用通知。不收集或提交任何信息。</footer>
+</main>
+<script>
+const colors=['#e1ab40','#347d53','#d84f42','#f19e8e','#84b8b4'];function celebrate(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return; for(let i=0;i<56;i++){const el=document.createElement('i');el.className='confetti';el.setAttribute('aria-hidden','true');el.style.cssText='--left:'+Math.random()*100+'%;--duration:'+(2+Math.random()*2)+'s;--delay:'+Math.random()*.8+'s;--drift:'+((Math.random()-.5)*200)+'px;--color:'+colors[i%colors.length];document.body.append(el);setTimeout(()=>el.remove(),5000);}}document.getElementById('celebrate').addEventListener('click',()=>{document.getElementById('response').hidden=false;celebrate();});celebrate();
+</script></body></html>
